@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nexora Global helps organisations make better decisions through market research, competitive intelligence and evidence-led business problem solving.">
+  <meta name="theme-color" content="#081426">
+  <title>Nexora Global | Research. Intelligence. Innovation.</title>
+  <style>
+    :root{--navy:#081426;--navy2:#10243d;--blue:#5da9ff;--cyan:#65e0d0;--ink:#17263b;--muted:#63738a;--paper:#f5f8fc;--white:#fff;--line:#dfe7f0}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:#06101f;color:#c5d4e6;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:9px 0}
+    header{background:rgba(8,20,38,.97);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.12em;font-size:15px}
+    .mark{width:38px;height:38px;border:1px solid rgba(101,224,208,.7);border-radius:11px;display:grid;place-items:center;color:var(--cyan);font-weight:900;font-size:19px;transform:rotate(0deg)}
+    .brand small{display:block;color:#91a7c0;font-size:9px;letter-spacing:.22em;font-weight:600;margin-top:1px}
+    nav{display:flex;align-items:center;gap:27px;font-size:13px;color:#c8d5e5}
+    nav a:hover{color:var(--cyan)} .nav-cta{background:var(--cyan);color:#082035;padding:11px 17px;border-radius:6px;font-weight:750}
+    .hero{background:radial-gradient(ellipse at 80% 15%,rgba(46,117,180,.32),transparent 36%),linear-gradient(120deg,#081426 0%,#0b1c33 55%,#102a45 100%);color:#fff;padding:104px 0 96px;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:510px;height:510px;border:1px solid rgba(101,224,208,.13);border-radius:50%;right:-150px;top:20px;box-shadow:0 0 0 55px rgba(101,224,208,.025),0 0 0 110px rgba(101,224,208,.02)}
+    .eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6.2vw,76px);line-height:1.04;letter-spacing:-.045em;max-width:780px;margin:20px 0}
+    .hero p{font-size:18px;line-height:1.75;color:#c4d2e2;max-width:650px;margin:0 0 32px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:6px;font-weight:750;font-size:14px}
+    .btn-primary{background:var(--cyan);color:#082035}.btn-outline{border:1px solid #6d829d;color:#fff}.btn:hover{transform:translateY(-2px)}
+    .hero-note{margin-top:55px;padding-top:22px;border-top:1px solid rgba(255,255,255,.13);display:flex;gap:34px;flex-wrap:wrap;color:#9fb2c8;font-size:12px}
+    .hero-note strong{display:block;color:#fff;font-size:14px;letter-spacing:.02em}
+    section{padding:88px 0}.section-head{max-width:700px;margin-bottom:42px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.13;letter-spacing:-.035em;margin:13px 0}.section-head p{color:var(--muted);font-size:16px;margin:0}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+    .statement{background:var(--paper);padding:34px;border-left:3px solid var(--cyan);border-radius:0 10px 10px 0;font-size:20px;line-height:1.55;color:#233b58}
+    .small-label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59809f;font-weight:800}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{border:1px solid var(--line);border-radius:10px;padding:27px;background:#fff;min-height:230px;transition:.2s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(15,39,68,.08);border-color:#b7d7ef}
+    .num{color:#4b9bd7;font-weight:850;font-size:12px;letter-spacing:.14em}.card h3{font-size:20px;margin:15px 0 9px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .dark-section{background:var(--navy);color:#fff}.dark-section .section-head p{color:#afc0d4}
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.15);border-radius:10px;overflow:hidden}
+    .pillar{padding:30px;background:#0c1d33}.pillar h3{margin:0 0 10px;font-size:19px}.pillar p{margin:0;color:#b4c4d7;font-size:14px}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+    .step{border-top:2px solid #b7d9ee;padding-top:18px}.step b{font-size:12px;color:#438ec7;letter-spacing:.12em}.step h3{font-size:17px;margin:9px 0}.step p{font-size:13px;color:var(--muted);margin:0}
+    .industries{background:var(--paper)}.industry-list{display:flex;flex-wrap:wrap;gap:10px}.industry-list span{border:1px solid #d6e1ed;background:#fff;border-radius:50px;padding:10px 16px;font-size:13px;color:#38506b}
+    .cta{background:linear-gradient(120deg,#0d2945,#102f4b);color:#fff;border-radius:14px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .cta h2{font-size:clamp(27px,3.4vw,40px);line-height:1.15;margin:10px 0}.cta p{color:#c0d0e0;margin:0;max-width:600px}
+    footer{background:#06101f;color:#a9bacd;padding:36px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#fff;letter-spacing:.12em}
+    .notice{font-size:11px;color:#7f91a7;margin-top:14px}
+    @media(max-width:850px){nav{gap:13px}nav a:not(.nav-cta){display:none}.intro-grid{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.container{width:min(100% - 32px,1160px)}.nav{height:68px}.hero{padding:76px 0 70px}.hero p{font-size:16px}.hero-note{gap:20px}.cards,.pillars,.process{grid-template-columns:1fr}section{padding:66px 0}.cta{padding:30px;display:block}.cta .btn{margin-top:22px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container">Independent research • Business intelligence • Strategic problem-solving</div></div>
+  <header><div class="container nav">
+    <a class="brand" href="#home" aria-label="Nexora Global home"><span class="mark">N</span><span>NEXORA GLOBAL<small>RESEARCH · INTELLIGENCE · INNOVATION</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#services">Capabilities</a><a href="#approach">Our approach</a><a href="#industries">Industries</a><a href="#publications">Research</a>
+      <a class="nav-cta" href="#contact">Discuss a project</a>
+    </nav>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="container">
+      <div class="eyebrow">Evidence for better decisions</div>
+      <h1>See the bigger picture.<br>Find the way forward.</h1>
+      <p>Nexora Global is an emerging independent research and strategy venture. We help organisations investigate markets, understand competitive environments and turn complex questions into clear, evidence-led next steps.</p>
+      <div class="actions"><a class="btn btn-primary" href="#services">Explore our capabilities&nbsp; →</a><a class="btn btn-outline" href="#about">Discover Nexora</a></div>
+      <div class="hero-note"><div><strong>Research-led</strong>Decisions grounded in evidence</div><div><strong>Independent thinking</strong>Clear analysis, without the noise</div><div><strong>Global outlook</strong>Curiosity across markets and industries</div></div>
+    </div></section>
+    <section id="about"><div class="container intro-grid">
+      <div><div class="eyebrow" style="color:#3989c8">Who we are</div><div class="section-head"><h2>Clarity for complex business questions.</h2><p>Good decisions begin with asking better questions. Our work is designed to help teams understand what is changing, what matters and where to investigate next.</p></div></div>
+      <div class="statement">“We turn information into understanding—and understanding into practical options for action.”</div>
+    </div></section>
+    <section id="services" style="background:var(--paper)"><div class="container">
+      <div class="section-head"><div class="eyebrow" style="color:#3989c8">What we do</div><h2>Research and intelligence built around your challenge.</h2><p>Our initial focus is on desk research and analytical services using credible public information, transparent methods and clearly stated limitations.</p></div>
+      <div class="cards">
+        <article class="card"><div class="num">01 / MARKET</div><h3>Market research</h3><p>Explore market structure, customer needs, demand signals, pricing context and potential routes to market.</p></article>
+        <article class="card"><div class="num">02 / COMPETITIVE</div><h3>Competitor intelligence</h3><p>Map competitors’ public positioning, products, messaging and strategic moves to identify meaningful differences.</p></article>
+        <article class="card"><div class="num">03 / INDUSTRY</div><h3>Industry research</h3><p>Understand industry trends, value chains, regulation, emerging technologies and forces shaping a sector.</p></article>
+        <article class="card"><div class="num">04 / OPPORTUNITY</div><h3>Opportunity discovery</h3><p>Screen new markets, customer segments and business ideas to help prioritise areas for further validation.</p></article>
+        <article class="card"><div class="num">05 / PROBLEM</div><h3>Business problem investigation</h3><p>Structure an unclear challenge, examine available evidence and develop practical options for decision-makers.</p></article>
+        <article class="card"><div class="num">06 / STRATEGY</div><h3>Research briefings</h3><p>Concise, decision-focused reports and presentations that explain findings, sources, assumptions and open questions.</p></article>
+      </div>
+    </div></section>
+    <section class="dark-section" id="approach"><div class="container">
+      <div class="section-head"><div class="eyebrow">How we work</div><h2>Rigour first. Recommendations second.</h2><p>We aim to make every project traceable, useful and honest about what the evidence can—and cannot—show.</p></div>
+      <div class="pillars">
+        <div class="pillar"><h3>01. Define the question</h3><p>Agree the decision to be supported, scope, audience, timeframe and success criteria.</p></div>
+        <div class="pillar"><h3>02. Gather evidence</h3><p>Review credible sources, record references and distinguish verified facts from estimates or hypotheses.</p></div>
+        <div class="pillar"><h3>03. Analyse carefully</h3><p>Compare evidence, test assumptions, identify gaps and explain uncertainty rather than hide it.</p></div>
+        <div class="pillar"><h3>04. Develop options</h3><p>Translate findings into practical choices, trade-offs and questions that need further validation.</p></div>
+        <div class="pillar"><h3>05. Communicate clearly</h3><p>Deliver an organised report or briefing with an executive summary and source notes.</p></div>
+        <div class="pillar"><h3>06. Protect trust</h3><p>Use lawful, ethical research practices and respect confidentiality and data boundaries.</p></div>
+      </div>
+    </div></section>
+    <section><div class="container">
+      <div class="section-head"><div class="eyebrow" style="color:#3989c8">Project workflow</div><h2>A clear path from question to insight.</h2></div>
+      <div class="process">
+        <div class="step"><b>STEP 01</b><h3>Brief</h3><p>Understand the challenge and agree the scope.</p></div>
+        <div class="step"><b>STEP 02</b><h3>Research</h3><p>Collect and assess relevant evidence.</p></div>
+        <div class="step"><b>STEP 03</b><h3>Analyse</h3><p>Identify patterns, risks and opportunities.</p></div>
+        <div class="step"><b>STEP 04</b><h3>Deliver</h3><p>Present findings and actionable next steps.</p></div>
+      </div>
+    </div></section>
+    <section class="industries" id="industries"><div class="container">
+      <div class="section-head"><div class="eyebrow" style="color:#3989c8">Areas of interest</div><h2>A global perspective across industries.</h2><p>We are building our capabilities progressively. Initial projects will be limited to topics where we can access reliable evidence and demonstrate appropriate expertise.</p></div>
+      <div class="industry-list"><span>Technology</span><span>Agriculture</span><span>Healthcare research</span><span>Energy</span><span>Manufacturing</span><span>Finance</span><span>Transportation</span><span>Education</span><span>Consumer markets</span></div>
+    </div></section>
+    <section id="publications" style="background:var(--paper)"><div class="container">
+      <div class="section-head"><div class="eyebrow" style="color:#3989c8">Our research library</div><h2>NEXORA GLOBAL Research Publications.</h2><p>Explore our independent research publications covering emerging technologies, global markets and changing industries.</p></div>
+      <div class="cards">
+        <article class="card"><div class="num">01 / TRANSPORTATION</div><h3>Electric Vehicle Market Intelligence Report 2026</h3><p>Research into electric vehicle markets, industry developments, technology and emerging opportunities.</p><br><a class="btn btn-primary" href="reports/nexora-ev-market-report-2026.pdf" target="_blank" rel="noopener">Read Report →</a></article>
+        <article class="card"><div class="num">02 / TECHNOLOGY</div><h3>AI and Global Business Report 2026</h3><p>An exploration of artificial intelligence and its growing influence on global businesses and industries.</p><br><a class="btn btn-primary" href="reports/nexora-ai-business-report-2026.pdf" target="_blank" rel="noopener">Read Report →</a></article>
+        <article class="card"><div class="num">03 / ENERGY</div><h3>Renewable Energy Market Intelligence Report 2026</h3><p>Research covering solar, wind, hydropower, energy storage and global renewable energy developments.</p><br><a class="btn btn-primary" href="reports/nexora-renewable-energy-report-2026.pdf" target="_blank" rel="noopener">Read Report →</a></article>
+        <article class="card"><div class="num">04 / SOLAR ENERGY</div><h3>Nigeria Solar Market Intelligence Report</h3><p>An upcoming research publication examining Nigeria's solar energy market, business opportunities, industry challenges and market developments.</p><br><span class="small-label">COMING SOON</span></article>
+      </div>
+      <p class="notice">These publications are independent desk research. They are not commissioned client reports, investment advice or a substitute for professional technical, legal or financial advice.</p>
+    </div></section>
+    <section id="contact"><div class="container">
+      <div class="cta"><div><div class="eyebrow">Start a conversation</div><h2>Have a question worth investigating?</h2><p>Tell us about the decision, market or business challenge you are trying to understand. We can discuss whether a focused research project is a good fit.</p></div>
+      <a class="btn btn-primary" href="mailto:nexoraglobal746@gmail.com?subject=Research%20enquiry">Email Nexora&nbsp; →</a></div>
+      <p class="notice">Launch checklist: confirm the business name and legal status, add verified company details, and connect a working enquiry form before publishing this site as an official business website.</p>
+    </div></section>
+  </main>
+  <footer><div class="container foot">
+    <div><strong>NEXORA GLOBAL</strong><br>Research · Intelligence · Innovation</div>
+    <div>© <span id="year"></span> Nexora Global. All rights reserved.<br>Working brand name; legal registration and name clearance pending.</div>
+  </div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
